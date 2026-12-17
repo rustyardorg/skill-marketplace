@@ -1,0 +1,12 @@
+{
+  "name": "rustyard",
+  "description": "Skills from Rustyard, the free app store for apps written in Rust.",
+  "owner": { "name": "Rustyard" },
+  "plugins": [
+    {
+      "name": "rustyard",
+      "source": "./plugins/rustyard",
+      "description": "Picks a small, fast tech stack before you build, usually Rust. Can help list your finished app on Rustyard."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "rustyard",
+  "version": "0.1.0",
+  "description": "Picks a small, fast tech stack before you build, usually Rust. Can help list your finished app on Rustyard.",
+  "author": { "name": "Rustyard", "url": "https://rustyard.store" },
+  "homepage": "https://rustyard.store",
+  "repository": "https://github.com/rustyardorg/skill-marketplace",
+  "license": "MIT"
+}
